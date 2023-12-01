@@ -1,0 +1,7 @@
+Welcome to the AdventOfCode2023 wiki!
+
+This year I will be using the [Advent of Code 2023](https://adventofcode.com/2023) as a coding exercise to practice solving problems using LabVIEW. All problems will be included in a single project and as I have done in previous years, there will be a few shared elements between days, mainly to handle the problem input.
+
+This is how I have progressed:
+
+* Day 1 - Trebuchet?! ** (Stats - Part 1: 01:02:14 #13725, Part 2: 03:40:50 #18163)
