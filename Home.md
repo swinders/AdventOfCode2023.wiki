@@ -5,3 +5,4 @@ This year I will be using the [Advent of Code 2023](https://adventofcode.com/202
 This is how I have progressed:
 
 * Day 1 - Trebuchet?! ** (Stats - Part 1: 01:02:14 #13725, Part 2: 03:40:50 #18163)
+* Day 2 - Cube Conundrum ** (Stats - Part 1: 02:37:21 #19381, Part 2: 02:48:44 #18579)
