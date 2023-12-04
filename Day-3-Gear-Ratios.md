@@ -8,6 +8,6 @@ Found all adjacent and used RegEx to see if there was a symbol.
 
 ## Part 2
 
-First I found all the ''. Then found all the numbers but this time checked to see if any of the '' locations were adjacent and added to an array. Finally multiplied any numbers that were adjacent to the same '*' and added.
+First I found all the '*'. Then found all the numbers but this time checked to see if any of the '*' locations were adjacent and added to an array. Finally multiplied any numbers that were adjacent to the same '*' and added.
 
 ![image](https://github.com/swinders/AdventOfCode2023/assets/3481349/012fa141-e7fc-4d6c-bc60-8cf777f89f51)
